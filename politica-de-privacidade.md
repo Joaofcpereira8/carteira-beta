@@ -1,6 +1,6 @@
 # Política de privacidade da Carteira
 
-_Última atualização: 25 de novembro de 2026_
+_Última atualização: 30 de novembro de 2026_
 
 A Carteira é uma app de finanças pessoais que funciona **só no teu telemóvel**. Esta política explica que
 informação a app usa, para quê, e onde fica.
